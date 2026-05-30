@@ -1,21 +1,22 @@
 import { motion } from "framer-motion";
-import partnerDubai from "@assets/s4_1780172077509.png";
-import partnerKC from "@assets/s3_1780172077509.png";
-import partnerAlShafar from "@assets/S1_1780172077481.png";
-import partnerMeghe from "@assets/s2_1780172077482.png";
+import partnerDubai from "@assets/s4_1780173099682.png";
+import partnerPearson from "@assets/s7_1780173099683.png";
+import partnerKC from "@assets/s3_1780173099681.png";
+import partnerAlShafar from "@assets/S1_1780173099679.png";
+import partnerMeghe from "@assets/s2_1780173099680.png";
+import partnerGlobal from "@assets/s8_1780173099684.png";
+import partnerKhalid from "@assets/s5_1780173099682.png";
 import studiumLogo from "@assets/Screenshot_2026-05-29_at_9.49.21_PM_1780173003143.png";
 
-const partners: { name: string; img?: string; isText?: boolean }[] = [
+const partners: { name: string; img: string }[] = [
   { name: "Dubai Knowledge (KHDA)", img: partnerDubai },
-  { name: "Pearson", isText: true },
+  { name: "Pearson", img: partnerPearson },
   { name: "KC Overseas Education", img: partnerKC },
   { name: "Al Shafar Group", img: partnerAlShafar },
   { name: "Meghe Group", img: partnerMeghe },
-  { name: "We Are Global", isText: true },
-  { name: "Global Advocacy & Legal Counsel", isText: true },
+  { name: "Global Advocacy & Legal Counsel", img: partnerGlobal },
+  { name: "Khalid Al-Ghurair Group", img: partnerKhalid },
   { name: "Studium Alliance", img: studiumLogo },
-  { name: "LEK Consulting", isText: true },
-  { name: "Colliers International", isText: true }
 ];
 
 export default function Partners() {
@@ -33,7 +34,7 @@ export default function Partners() {
           <p className="text-lg text-muted-foreground">Strategic stakeholders and partners I've collaborated with across the education and business landscape.</p>
         </motion.div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
           {partners.map((partner, idx) => (
             <motion.div
               key={idx}
@@ -41,18 +42,14 @@ export default function Partners() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: idx * 0.05 }}
-              className="bg-card border border-border rounded-lg p-5 flex flex-col items-center justify-center gap-3 h-32 hover:border-white/30 transition-all duration-300"
+              className="bg-white rounded-xl p-6 flex items-center justify-center h-32 hover:shadow-lg transition-shadow duration-300"
               data-testid={`card-partner-${idx}`}
             >
-              {partner.img ? (
-                <img
-                  src={partner.img}
-                  alt={partner.name}
-                  className="max-h-14 max-w-full object-contain grayscale hover:grayscale-0 transition-all duration-300"
-                />
-              ) : (
-                <span className="font-bold text-white text-center text-sm leading-tight">{partner.name}</span>
-              )}
+              <img
+                src={partner.img}
+                alt={partner.name}
+                className="max-h-16 max-w-full object-contain"
+              />
             </motion.div>
           ))}
         </div>

@@ -37,7 +37,7 @@ export default function Hero() {
               <a href="#contact">Get in Touch</a>
             </Button>
             <Button size="lg" variant="outline" asChild className="border-border hover:bg-accent hover:text-white">
-              <a href="https://www.linkedin.com/in/anvar-sathath/" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.linkedin.com/in/anvar-sathath-mba/" target="_blank" rel="noopener noreferrer">
                 <Linkedin className="w-4 h-4 mr-2" />
                 LinkedIn
               </a>

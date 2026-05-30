@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import tiibLogo from "@assets/Screenshot_2026-05-31_at_12.33.12_AM_1780173199710.png";
 import regentLondonLogo from "@assets/Screenshot_2026-05-29_at_9.09.53_PM_1780173003146.png";
 import regentMELogo from "@assets/Screenshot_2026-05-29_at_9.10.35_PM_1780173003145.png";
 import ukcbcLogo from "@assets/Screenshot_2026-05-29_at_9.11.26_PM_1780173003145.png";
@@ -8,44 +9,16 @@ import goldexLogo from "@assets/Screenshot_2026-05-29_at_9.13.41_PM_178017300314
 import hubxLogo from "@assets/Screenshot_2026-05-29_at_9.22.33_PM_1780173003143.png";
 import gihLogo from "@assets/Screenshot_2026-05-30_at_9.40.18_PM_1780173003139.png";
 
-const brands = [
-  {
-    label: "TIIB – The Innovation Institute of Business",
-    isText: true,
-    textName: "TIIB"
-  },
-  {
-    label: "Regent College London",
-    img: regentLondonLogo
-  },
-  {
-    label: "Regent Middle East",
-    img: regentMELogo
-  },
-  {
-    label: "Regent HubX",
-    img: hubxLogo
-  },
-  {
-    label: "Gulf Indian High School – Dubai",
-    img: gihLogo
-  },
-  {
-    label: "UK College of Business and Computing (UKCBC) – Dubai & London",
-    img: ukcbcLogo
-  },
-  {
-    label: "BYJU'S – The Learning App",
-    img: byjusLogo
-  },
-  {
-    label: "BYJU'S EarlyLearn",
-    img: byjusEarlyLearnLogo
-  },
-  {
-    label: "Goldex Investments – London",
-    img: goldexLogo
-  }
+const brands: { label: string; img: string }[] = [
+  { label: "TIIB – The Innovation Institute of Business", img: tiibLogo },
+  { label: "Regent College London", img: regentLondonLogo },
+  { label: "Regent Middle East", img: regentMELogo },
+  { label: "Regent HubX", img: hubxLogo },
+  { label: "Gulf Indian High School – Dubai", img: gihLogo },
+  { label: "UK College of Business & Computing (UKCBC)", img: ukcbcLogo },
+  { label: "BYJU'S – The Learning App", img: byjusLogo },
+  { label: "BYJU'S EarlyLearn", img: byjusEarlyLearnLogo },
+  { label: "Goldex Investments – London", img: goldexLogo },
 ];
 
 export default function Portfolio() {
@@ -73,17 +46,11 @@ export default function Portfolio() {
               className="bg-white rounded-xl p-5 flex flex-col items-center justify-center text-center gap-3 min-h-[120px] group hover:shadow-lg transition-shadow"
               data-testid={`card-brand-${idx}`}
             >
-              {brand.img ? (
-                <img
-                  src={brand.img}
-                  alt={brand.label}
-                  className="max-h-14 max-w-full object-contain group-hover:scale-105 transition-transform"
-                />
-              ) : (
-                <span className="text-2xl font-black text-black uppercase tracking-tight">
-                  {brand.textName}
-                </span>
-              )}
+              <img
+                src={brand.img}
+                alt={brand.label}
+                className="max-h-14 max-w-full object-contain group-hover:scale-105 transition-transform"
+              />
               <p className="text-xs text-gray-500 font-medium leading-tight">{brand.label}</p>
             </motion.div>
           ))}

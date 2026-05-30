@@ -39,7 +39,7 @@ export default function Navbar() {
 
         <div className="flex items-center">
           <a
-            href="https://www.linkedin.com/in/anvar-sathath/"
+            href="https://www.linkedin.com/in/anvar-sathath-mba/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-muted-foreground hover:text-white transition-colors"
