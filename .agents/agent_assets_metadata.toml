@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "0Xfr5J9gRENpER6T7uKyk"
+uri = "file://anvar-portfolio.tar.gz"
+type = "unspecified"
+title = "Anvar Sathath Portfolio – Source Code"
