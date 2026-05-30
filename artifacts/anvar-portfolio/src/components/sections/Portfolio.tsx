@@ -14,7 +14,7 @@ const brands: { label: string; img: string }[] = [
   { label: "Regent College London", img: regentLondonLogo },
   { label: "Regent Middle East", img: regentMELogo },
   { label: "Regent HubX", img: hubxLogo },
-  { label: "Gulf Indian High School – Dubai", img: gihLogo },
+  { label: "", img: gihLogo },
   { label: "UK College of Business & Computing (UKCBC)", img: ukcbcLogo },
   { label: "BYJU'S – The Learning App", img: byjusLogo },
   { label: "BYJU'S EarlyLearn", img: byjusEarlyLearnLogo },

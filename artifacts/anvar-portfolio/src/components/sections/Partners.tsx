@@ -7,6 +7,7 @@ import partnerMeghe from "@assets/s2_1780173099680.png";
 import partnerGlobal from "@assets/s8_1780173099684.png";
 import partnerKhalid from "@assets/s5_1780173099682.png";
 import studiumLogo from "@assets/Screenshot_2026-05-29_at_9.49.21_PM_1780173003143.png";
+import emiratesIslamicLogo from "@assets/Screenshot_2026-05-31_at_12.49.22_AM_1780174213451.png";
 
 const partners: { name: string; img: string }[] = [
   { name: "Dubai Knowledge (KHDA)", img: partnerDubai },
@@ -17,6 +18,7 @@ const partners: { name: string; img: string }[] = [
   { name: "Global Advocacy & Legal Counsel", img: partnerGlobal },
   { name: "Khalid Al-Ghurair Group", img: partnerKhalid },
   { name: "Studium Alliance", img: studiumLogo },
+  { name: "Emirates Islamic", img: emiratesIslamicLogo },
 ];
 
 export default function Partners() {
@@ -30,8 +32,8 @@ export default function Partners() {
           className="mb-16 text-center max-w-3xl mx-auto"
         >
           <div className="text-sm font-semibold text-muted-foreground uppercase tracking-widest mb-2">Stakeholders &amp; Partners</div>
-          <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">Trusted Network</h2>
-          <p className="text-lg text-muted-foreground">Strategic stakeholders and partners I've collaborated with across the education and business landscape.</p>
+          <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">Trust &amp; Network</h2>
+          <p className="text-lg text-muted-foreground">A few of the strategic stakeholders and partners are collaborators within a close education and business ecosystem.</p>
         </motion.div>
 
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
