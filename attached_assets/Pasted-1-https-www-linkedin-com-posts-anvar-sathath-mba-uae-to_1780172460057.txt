@@ -1,0 +1,261 @@
+1- https://www.linkedin.com/posts/anvar-sathath-mba_uae-to-the-world-activity-7410333573037162496-UE7e?utm_source=share&utm_medium=member_ios&rcm=ACoAACSW50cB45bh1xLkCVDGoUiCJukbGtnqBKE 2.https://www.linkedin.com/posts/anvar-sathath-mba_educationinnovation-industryacademia-futureoflearning-activity-7413956434230566912-uyI_?utm_source=share&utm_medium=member_ios&rcm=ACoAACSW50cB45bh1xLkCVDGoUiCJukbGtnqBKE 3.https://www.linkedin.com/posts/tiib-dubai_masteroneskill-stayfocused-growthmindset-ugcPost-7418894184066994176-mwhf?utm_medium=ios_app&rcm=ACoAACSW50cB45bh1xLkCVDGoUiCJukbGtnqBKE&utm_source=social_share_send&utm_campaign=copy_link . .... I have an article called HON strategy, which I publish on LinkedIn, and to have more than 10 to 15 plus articles. Make sure that all are on the website. I am attaching the link to that article, okay. 1- https://www.linkedin.com/newsletters/eduai-strategy-growth-7290693504660332545
+
+
+Show less
+a day ago
+
+
+Revert
+
+Base44 AI
+Base44
+
+Let me fetch the LinkedIn newsletter to get article details, then build everything in parallel.
+
+Fetched
+linkedin.com
+Format: markdown
+LinkedIn can't be scraped directly. I'll build the endorsements section, update the articles section with the newsletter link and placeholder articles, add LinkedIn video links, and apply the Obsidian-inspired black & white theme — all in parallel.
+
+Wrote
+portfolio/Endorsements Section
+Wrote
+portfolio/Articles Section
+Wrote
+portfolio/Videos Section
+Now update the theme to Obsidian-inspired black & white and wire the endorsements section into the Home page:
+
+Edited
+styles
+Edited
+Home Page
+Now update the navbar to include the Endorsements link, and fix the hero/about/journey sections to use the new black & white palette properly:
+
+Edited
+portfolio/Navbar
+Done. Here's what was added and changed:
+
+Obsidian black & white theme — clean monochrome palette, no more navy/gold
+Endorsements section — all 8 LinkedIn recommendations displayed in an animated carousel with profile photos (grayscale), names, titles and relationship context
+Videos — 3 YouTube embeds + 3 LinkedIn video links (with click-through since LinkedIn videos can't be directly embedded)
+Articles — 15 article cards all linking to your EduAI Strategy & Growth newsletter, with a subscribe CTA
+Navbar — updated to include Endorsements link
+a day ago
+p
+Attached content
+In the sessions, a build brands I have built and grown, so I will upload the new TIIB logo, edit it, load it, and then remove the DET logo and the picture. I don't want it there.
+
+There is a region hub X written logo. Remove that as well. Remove the by juice is, which is UK CBC. Remove that logo.
+In the text provided for by juice early learn, it is by juice. By juice, the learning app is by do so Lillian. Alter the written names, which are not correct. Under by do so Lillian, it is by juice early learn, and under by just learning app, it is UK College of Business and Computing Dubai. Write it down under the by GHS cool. I will upload another logo:
+TIIB
+Kaspas UK Arrange it in the order of:
+TIIB
+Region College London
+Region Middle East
+Region tech support
+UK College of Business and Computing
+By juice
+The Cusp
+The Bollocks Investment
+
+Show more
+3 hours ago
+
+
+Revert
+
+Base44 AI
+Base44
+
+Looking at the screenshot and your instructions, I'll restructure the brands section with the correct logos, names, and order.
+
+Read
+portfolio/Portfolio Brands
+Edited
+portfolio/Portfolio Brands
+Done. Updated the brands section: new TIIB logo applied, removed DET, Regent HubX, and UKCBC logos, fixed all brand names, and reordered everything as requested.
+
+3 hours ago
+div
+Attached content
+So, in the same area:
+
+Remove the Kaspers UK logo and box . and put Goldex Investments -London.
+
+I have uploaded another logo. Upload it and remove the old logo an =d GIH school Garhoud Dubai.
+
+You can put OK and UK College of Business and Computing, with correct abbreviations, and then the boy and - Dubai , London.
+
+That's it, and then put Gulf in high school after the region hub X logo, after region to India tech support.
+
+Okay, I think that's it. Remote as far as you kill. Oh yeah.And make Dubai so in the trusted networks and stakeholders, put the following order:
+
+Dubai Knowledge KGD
+Pearson
+KC Overseas
+Al Shafar Group
+Meghe Group
+We Are Global at OK
+See In Legal
+Stadium Loans
+Leak In Curious Arrange it accordingly.
+
+Show more
+3 hours ago
+
+
+Revert
+
+Base44 AI
+Base44
+
+Let me read the current state of both files first.
+
+Read
+portfolio/Portfolio Brands
+Read
+portfolio/Partners Section
+Now I'll update both files in parallel — brands list restructured with the new Gulf Indian High School logo, and stakeholders reordered:
+
+Edited
+portfolio/Portfolio Brands
+Edited
+portfolio/Partners Section
+Done — brands updated with the new Gulf Indian High School logo, Kaspas removed, GIH Garhoud replaced, correct names/order applied; and stakeholders reordered as requested.
+
+3 hours ago
+Articles below, 24 editions published all to the website. I'm attaching the title of the article, and also I'm attaching the link of the article so it directly goes there. 1. Micro-Credentials & Digital Badging: The Future of Education in the UAE . link - https://www.linkedin.com/pulse/micro-credentials-digital-badging-future-education-uae-anvar-sathath-odfef 2. Abu Dhabi’s Full-Stack Future: From Research to National Impact link ; https://www.linkedin.com/pulse/abu-dhabis-full-stack-future-from-research-national-impact-sathath-oclof 3. Market Overview & Key Trends: How AI Is Reshaping Education liink https://www.linkedin.com/pulse/market-overview-key-trends-how-ai-reshaping-education-anvar-sathath-fxsde/?trackingId=oGJUVncgTC2mPaW4OwhRgw%3D%3D 4. AI in Education: From Experiment to an $88B Global Transformation link - https://www.linkedin.com/pulse/ai-education-from-experiment-88b-global-anvar-sathath-iu5ie 5. The 8 Fundamental Ways AI Is Reshaping Education — A Leadership Perspective link - https://www.linkedin.com/pulse/8-fundamental-ways-ai-reshaping-education-leadership-anvar-sathath-od9ce 6. Khanmigo in K–12: A Strategic AI Advantage for GCC School Leadership link ; https://www.linkedin.com/pulse/khanmigo-k12-strategic-ai-advantage-gcc-school-anvar-sathath-moive 7.Bridging the Readiness Gap Through Partnership link ; https://www.linkedin.com/pulse/bridging-readiness-gap-through-partnership-anvar-sathath-hz9rf 8. UAE: The World’s AI Leader — And the Future Everyone Should Be Watching link ;https://www.linkedin.com/pulse/uae-worlds-ai-leader-future-everyone-should-watching-anvar-sathath-gybnf 9. AI + Extended Reality: The Next Three Years Will Redefine How Students Learn link :https://www.linkedin.com/pulse/ai-extended-reality-next-three-years-redefine-how-students-sathath-kkupf 10. UAE Startup Ecosystems: A New Era of Innovation link :https://www.linkedin.com/pulse/uae-startup-ecosystems-new-era-innovation-anvar-sathath-ao0if 11. A Major Move for the UAE’s AI Future link - https://www.linkedin.com/pulse/major-move-uaes-ai-future-anvar-sathath-dtu6f 12- From Oil to Ideas: Turning Dubai into a Global Education and Tech Export Hub - LinNK -https://www.linkedin.com/pulse/from-oil-ideas-turning-dubai-global-education-tech-export-sathath-52auf 13. Rethinking Education: From Mass Delivery to Personalised Innovation LINK - https://www.linkedin.com/pulse/rethinking-education-from-mass-delivery-personalised-anvar-sathath-etowe 14 . Mohammed bin Zayed University of Artificial Intelligence: A Strategic Engine for the Future of Education, Research, and Industry - LINK - https://www.linkedin.com/pulse/mohammed-bin-zayed-university-artificial-intelligence-anvar-sathath-dpbxf 15- The GEMS Global Teacher Prize: A Blueprint for Impactful Education Campaigns LINK - https://www.linkedin.com/pulse/gems-global-teacher-prize-blueprint-impactful-anvar-sathath-zhf1f 16- Strategic Alignment in UAE Education: My View on Taaleem’s Acquisition of Kids First Group LINK - https://www.linkedin.com/pulse/strategic-alignment-uae-education-my-view-taaleems-kids-sathath-ptvnf 17- Latest Restructuring at Microsoft – What to Learn and Observe LINK https://www.linkedin.com/pulse/latest-restructuring-microsoft-what-learn-observe-anvar-sathath-zf3hf 18- "The Future of Tele Business: What's Next?" Bland.com - The complete teleoperator Agent LINK - https://www.linkedin.com/pulse/future-tele-business-whats-next-blandcom-complete-agent-sathath-o0qef 19- Content is king : Social Media Content Creation Trends for 2025 LINK - https://www.linkedin.com/pulse/content-king-social-media-creation-trends-2025-anvar-sathath-8m8vf 20 - "From SaaS to AaaS: The Disruption of Marketing Tech You Can’t Ignore" LINK https://www.linkedin.com/pulse/from-saas-aaas-disruption-marketing-tech-you-cant-ignore-sathath-otczf 21- Stay Focused with the Right Tool: Insights from My Experience LINK - https://www.linkedin.com/pulse/stay-focused-right-tool-insights-from-my-experience-anvar-sathath-c6rrf 22- Outside the Well: Breaking Free from Human-Made Constraints in Marketing LIINK - https://www.linkedin.com/pulse/outside-well-breaking-free-from-human-made-marketing-anvar-sathath-i6jlf 23- SURVIVAL OF THE FITTEST IN K-12 & HIGHER EDUCATION: CALL IT THE ERA OF PRODUCTIVITY REVOLUTION AND PACE LINK - https://www.linkedin.com/pulse/survival-fittest-k-12-higher-education-call-era-pace-anvar-sathath-f7wef 24 - "Enhancing Marketing Strategies: How Educational Brands Can Stay Relevant and Engaging" LINK - https://www.linkedin.com/pulse/enhancing-marketing-strategies-how-educational-brands-anvar-sathath-nc0hf look, there are articles and a newsletter inside this website, and make sure that it is added as per the relevance. You can add higher education, what's touching in higher education, mergers and acquisitions, etc., on the very top of the list, and then you can arrange the rest of the things below.
+
+
+Show less
+2 hours ago
+
+
+Revert
+
+Base44 AI
+Base44
+
+Updating the articles section with all 24 real articles, properly categorized and ordered by relevance.
+
+Edited
+portfolio/Articles Section
+Now update the grid rendering to show category grouping labels and a cleaner article count badge:
+
+Edited
+portfolio/Articles Section
+All 24 real articles are now live with their actual LinkedIn links, ordered by relevance — Higher Education & M&A first, then AI & EdTech, UAE Strategy, Marketing, and Leadership.
+
+2 hours ago
+h2
+Change brand in portfolio. Change brands I have built and grown to brands I have supported in their growth journey to the below statement or below heading, okay. Brands I Have Supported in Their Growth Journey
+
+
+Show more
+an hour ago
+
+
+Revert
+
+Base44 AI
+Base44
+
+Edited
+portfolio/Portfolio Brands
+Done.
+
+an hour ago
+Attached content
+Make these changes:
+
+Change the current changes.
+Upload my picture with the black and white picture which I have uploaded.
+Regarding the first page about me, make the alignment of the text correct.
+Coming down, just remove the years in which I have worked in the institution. In my From Vision to Impact Back Road Journey, you can delete the years which I have associated with organizations.
+Coming to remove the sessions of research and academic contributions and certifications or cognitions, remove these two sessions.
+If we use, I will hand a linked endorsement. Rearrange: the first one is Zebby, the first one is for Dr. Rashi Singh as a first light, then Emmanuel, then Dalida bin See, then Patson, then Taufik Muhammad, then the others.
+
+Show more
+an hour ago
+
+
+Revert
+
+Base44 AI
+Base44
+
+Let me read all the relevant files first.
+
+Read
+portfolio/Hero Section
+Read
+portfolio/Journey Section
+Read
+portfolio/Endorsements Section
+Now I'll make all changes in parallel:
+
+Edited
+portfolio/Hero Section
+Edited
+portfolio/Journey Section
+Now fix hero text alignment and remove the two badge sections from ArticlesSection, and reorder endorsements:
+
+Edit
+portfolio/Hero Section
+Edited
+portfolio/Articles Section
+Edited
+portfolio/Endorsements Section
+Let me read the ArticlesSection to fix the hero text alignment:
+
+Read
+portfolio/Articles Section
+The ArticlesSection already looks correct (the badge sections were removed in a prior step). Now let me fix the hero text alignment issue — the find_replace failed because the file uses different whitespace:
+
+Read
+portfolio/Hero Section
+Edit
+portfolio/Hero Section
+The paragraph spans oddly across lines — I'll rewrite the whole HeroSection cleanly:
+
+Wrote
+portfolio/Hero Section
+All changes done — new B&W photo uploaded, hero text split into two clean paragraphs, dates removed from journey section, research/certifications sections removed from articles, and endorsements reordered with Dr. Rashi Singh first, then Emmanuella, Delita, Patson, Thoufeek, then the rest.
+
+an hour ago
+
+Latest messages
+
+0 credits remaining
+Don't stop now - Get 30% off select yearly plans and keep building.
+
+Limited time offer 20:45:14
+
+Upgrade Plan
+Credits renew in 3h : 39m
+0 credits remaining
+
+
+
+
+
+Preview
+Dashboard
+
+
+
+
+
+30% off
+
+Publish
+
+Back to Dashboard
+Code files
+
+
+
+src
+
+api
+
