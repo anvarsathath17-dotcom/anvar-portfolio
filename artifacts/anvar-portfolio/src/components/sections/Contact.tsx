@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { useForm } from "react-hook-form";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
@@ -10,8 +10,7 @@ export default function Contact() {
   const { register, handleSubmit, reset, formState: { isSubmitting } } = useForm();
   const [success, setSuccess] = useState(false);
 
-  const onSubmit = (data: any) => {
-    // Simulate form submission
+  const onSubmit = (_data: unknown) => {
     setTimeout(() => {
       setSuccess(true);
       reset();
@@ -23,15 +22,17 @@ export default function Contact() {
     <section id="contact" className="py-24">
       <div className="container mx-auto px-6">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
           >
             <div className="text-sm font-semibold text-muted-foreground uppercase tracking-widest mb-2">Get in Touch</div>
-            <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">Let's Build the Future Together</h2>
+            <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">Let's Build the<br />
+              <span className="text-muted-foreground">Future Together</span>
+            </h2>
             <p className="text-lg text-muted-foreground mb-12 max-w-md">
-              Whether it's portfolio growth strategy, M&A opportunities, or AI-driven education transformation — I'm always open to meaningful conversations.
+              Whether it's portfolio growth strategy, M&amp;A opportunities, or AI-driven education transformation — I'm always open to meaningful conversations.
             </p>
 
             <div className="space-y-8">
@@ -41,19 +42,41 @@ export default function Contact() {
                 </div>
                 <div>
                   <div className="font-semibold text-white mb-1">Phone</div>
-                  <div className="text-muted-foreground">+971 588635711</div>
-                  <div className="text-muted-foreground">+44 7737 107077</div>
+                  <a href="tel:+971588635711" className="text-muted-foreground hover:text-white transition-colors block">+971 588635711</a>
+                  <a href="tel:+447737107077" className="text-muted-foreground hover:text-white transition-colors block">+44 7737 107077</a>
                 </div>
               </div>
+
+              <div className="flex items-start gap-4">
+                <div className="p-3 bg-card rounded-lg border border-border text-white">
+                  <MessageCircle className="w-6 h-6" />
+                </div>
+                <div>
+                  <div className="font-semibold text-white mb-1">WhatsApp</div>
+                  <a
+                    href="https://wa.me/971588635711"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-muted-foreground hover:text-white transition-colors"
+                    data-testid="link-whatsapp"
+                  >
+                    Message on WhatsApp
+                  </a>
+                </div>
+              </div>
+
               <div className="flex items-start gap-4">
                 <div className="p-3 bg-card rounded-lg border border-border text-white">
                   <Mail className="w-6 h-6" />
                 </div>
                 <div>
                   <div className="font-semibold text-white mb-1">Email</div>
-                  <div className="text-muted-foreground">anvarsathath7@gmail.com</div>
+                  <a href="mailto:anvarsathath7@gmail.com" className="text-muted-foreground hover:text-white transition-colors">
+                    anvarsathath7@gmail.com
+                  </a>
                 </div>
               </div>
+
               <div className="flex items-start gap-4">
                 <div className="p-3 bg-card rounded-lg border border-border text-white">
                   <MapPin className="w-6 h-6" />
@@ -66,7 +89,7 @@ export default function Contact() {
             </div>
           </motion.div>
 
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, x: 20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
@@ -82,34 +105,32 @@ export default function Contact() {
               </div>
             ) : (
               <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
-                <div>
-                  <Input 
-                    placeholder="Your Name" 
-                    {...register("name", { required: true })}
-                    className="bg-background border-border"
-                  />
-                </div>
-                <div>
-                  <Input 
-                    type="email" 
-                    placeholder="Your Email" 
-                    {...register("email", { required: true })}
-                    className="bg-background border-border"
-                  />
-                </div>
-                <div>
-                  <Textarea 
-                    placeholder="Your Message" 
-                    rows={5}
-                    {...register("message", { required: true })}
-                    className="bg-background border-border resize-none"
-                  />
-                </div>
-                <Button 
-                  type="submit" 
-                  size="lg" 
+                <Input
+                  placeholder="Your Name"
+                  {...register("name", { required: true })}
+                  className="bg-background border-border"
+                  data-testid="input-name"
+                />
+                <Input
+                  type="email"
+                  placeholder="Your Email"
+                  {...register("email", { required: true })}
+                  className="bg-background border-border"
+                  data-testid="input-email"
+                />
+                <Textarea
+                  placeholder="Your Message"
+                  rows={5}
+                  {...register("message", { required: true })}
+                  className="bg-background border-border resize-none"
+                  data-testid="input-message"
+                />
+                <Button
+                  type="submit"
+                  size="lg"
                   className="w-full bg-white text-black hover:bg-white/90"
                   disabled={isSubmitting}
+                  data-testid="button-send-message"
                 >
                   {isSubmitting ? "Sending..." : "Send Message"}
                 </Button>
