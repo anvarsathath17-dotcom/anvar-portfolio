@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Linkedin } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import anvarPhoto from "@assets/ChatGPT_Image_May_30,_2026,_10_56_27_PM_1780172121375.png";
+import anvarPhoto from "@assets/IMG_3452_1780174725304.JPG";
 
 export default function Hero() {
   return (
