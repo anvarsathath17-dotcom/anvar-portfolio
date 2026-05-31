@@ -13,7 +13,7 @@ export default function Journey() {
       title: "Commercial Director – Strategy & Organizational Growth",
       company: "Regent Middle East / Regent College London",
       location: "Dubai, UAE",
-      desc: "Scaled institutional revenue from AED 800K to AED 39M with a potential acquisition. Delivered 211% YoY growth on single entities. Built international partner ecosystem across 11 countries, creating £1.6M in incremental revenue for Regent College London alone in one year. Grew the organisation from 5 staff to 360+ employees, with 80+ indirect reports and 80+ team members."
+      desc: "Scaled institutional revenue from AED 800K to AED 39M with a potential acquisition. Delivered 211% YoY growth on single entities. Built international partner ecosystem across 11 countries, creating £1.6M in incremental revenue for Regent College London alone in one year. Grew the organisation from 5 staff to 360+ employees, with 18+ direct reports and 80+ team members."
     },
     {
       title: "Commercial Director – Acquisition Integration",
