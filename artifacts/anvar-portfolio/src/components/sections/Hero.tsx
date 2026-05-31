@@ -25,7 +25,7 @@ export default function Hero() {
 
             <div className="space-y-5 text-lg text-muted-foreground leading-relaxed max-w-xl">
               <p>
-                A growth-focused education leader with a proven track record of delivering over AED 250 million in strategic impact across the UAE, UK, and international markets. Experienced in transforming educational institutions through AI adoption, innovation, commercialization, revenue diversification, strategic partnerships, mergers and acquisitions, and future-ready learning ecosystems.
+                A growth-focused education leader with a proven track record of delivering over AED 240 million in strategic impact across the UAE, UK, and international markets. Experienced in transforming educational institutions through AI adoption, innovation, commercialization, revenue diversification, strategic partnerships, mergers and acquisitions, and future-ready learning ecosystems.
               </p>
               <p>
                 Passionate about helping educational institutions, investors, and industry partners unlock sustainable growth by aligning institutional strategies with emerging workforce demands, technological advancement, and the UAE's D33 and E33 agendas.
@@ -46,7 +46,7 @@ export default function Hero() {
 
             <div className="pt-10 border-t border-border/40 grid grid-cols-3 gap-6">
               <div>
-                <div className="text-3xl font-bold text-white mb-1">250M+</div>
+                <div className="text-3xl font-bold text-white mb-1">240M+</div>
                 <div className="text-xs text-muted-foreground uppercase tracking-wider">AED Value Impact</div>
               </div>
               <div>
